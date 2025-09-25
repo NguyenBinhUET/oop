@@ -40,21 +40,54 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Distance.executor": "Run",
     "Application.Introduction.executor": "Run",
+    "Application.SumOfSines.executor": "Run",
+    "Application.SumOfTwoDice.executor": "Run",
+    "Application.ThreeSort.executor": "Run",
+    "Application.WindChill.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "last_opened_file_path": "C:/Users/Admin/OneDrive/Máy tính/HK3/OOP/oop/HW1",
     "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.WindChill">
     <configuration name="&lt;template&gt;" type="TestNG" default="true" selected="false">
       <option name="VM_PARAMETERS" value="-ea" />
       <option name="WORKING_DIRECTORY" value="%MODULE_WORKING_DIR%" />
     </configuration>
+    <configuration name="Distance" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="Distance" />
+      <module name="HW1" />
+      <option name="PROGRAM_PARAMETERS" value="3 4" />
+      <method v="2" />
+    </configuration>
     <configuration name="Introduction" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="Introduction" />
       <module name="HW1" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SumOfSines" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="SumOfSines" />
+      <module name="HW1" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SumOfTwoDice" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="SumOfTwoDice" />
+      <module name="HW1" />
+      <method v="2" />
+    </configuration>
+    <configuration name="ThreeSort" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ThreeSort" />
+      <module name="HW1" />
+      <option name="PROGRAM_PARAMETERS" value="3 2 1" />
+      <method v="2" />
+    </configuration>
+    <configuration name="WindChill" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="WindChill" />
+      <module name="HW1" />
+      <option name="PROGRAM_PARAMETERS" value="20 20" />
       <method v="2" />
     </configuration>
     <configuration default="true" type="Application" factoryName="Application">
